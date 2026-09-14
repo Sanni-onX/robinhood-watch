@@ -1,0 +1,33 @@
+{
+  "name": "robinhood-watch",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Signal engine for Robinhood Chain (4663): token runner detection with honeypot defence, plus NFT mint momentum.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build:sim": "node scripts/build-sim.mjs",
+    "build:swap": "node scripts/build-swap.mjs",
+    "deploy:swap": "tsx src/cli/deploy-swap.ts",
+    "dev": "tsx watch src/index.ts",
+    "start": "tsx src/index.ts",
+    "nft": "tsx src/cli/nft-scan.ts",
+    "wallet": "tsx src/cli/wallet.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.7.0",
+    "dotenv": "^16.4.7",
+    "viem": "^2.21.55"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.12",
+    "@types/node": "^22.10.2",
+    "@types/ws": "^8.18.1",
+    "solc": "0.8.24",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}

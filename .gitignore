@@ -1,0 +1,16 @@
+.env
+.env.local
+.env.*.local
+node_modules/
+data/
+wallets/
+logs/
+dist/
+src/safety/sim.bytecode.json
+src/execute/swap.bytecode.json
+nft_keys.txt
+*.log
+.claude/
+_diag_*.ts
+_trace_*.ts
+_repro_*.ts
